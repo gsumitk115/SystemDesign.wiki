@@ -1,0 +1,6 @@
+ The following points are very useful in system design.
+
+# Functional Requirement.
+# Non Functional Requirement. 
+   These are some points for non-functional requirements
+
